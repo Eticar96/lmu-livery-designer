@@ -10,12 +10,15 @@ firmato), come verificare che il file sia autentico, e cosa fa esattamente l'ins
 
 ### ⬇️ Poi: [scarica l'ultima versione](https://github.com/Eticar96/lmu-livery-designer/releases/latest)
 
-Windows 10 / 11 a 64 bit · 1,2 GB · serve internet solo per attivare la chiave.
+Windows 10 / 11 a 64 bit · 2 GB · internet per attivare la chiave e per la Livrea con AI.
 
 ---
 
 ## Cosa fa
 
+- **Vettura in 3D** su 17 vetture PRO: giri l'auto e sposti gli adesivi direttamente sulla carrozzeria
+- **Livrea con AI** da un marchio, da un render, da zero o da un'opera d'arte (con la tua chiave Google Gemini;
+  dall'opera d'arte funziona senza AI)
 - **32 vetture, 124 varianti** — Hypercar, LMP2, LMGT3, con le annate dei campionati WEC,
   Le Mans ed ELMS e i cartelli numero gara giusti per ognuno
 - **Preset professionali** per classe, costruiti sui ruoli dei pannelli di ogni vettura: il
@@ -26,19 +29,14 @@ Windows 10 / 11 a 64 bit · 1,2 GB · serve internet solo per attivare la chiave
 - **Caricamento diretto in Le Mans Ultimate**: un pulsante, la livrea è in pista
 - Esportazione in **TGA non compresso**, il formato che il gioco vuole davvero
 
-## Provarla
+## Come averla
 
-L'app si apre con una chiave. La **prova gratuita dura 7 giorni** e permette di usare tutto
-l'editor e di caricare **3 livree dentro il gioco**, per vedere il risultato in pista prima di
-decidere.
+L'app si apre con una **chiave di licenza**: comprende tutto l'editor, tutte le vetture e tutti i
+preset, e crei, scarichi e carichi in gioco le livree che vuoi, senza limiti.
 
-Le livree che fai durante la prova **restano salvate**: se poi prendi la licenza completa, le
-riapri esattamente dove le avevi lasciate.
-
-> ### Per ricevere una chiave di prova
-> Entra nel server Discord **[LZR Livery Designer](https://discord.gg/emM5QUXczS)** e scrivimi
-> in privato: ti mando la chiave e ti do una mano se qualcosa non va.
-> La prova è **una per computer**, quindi richiedila dal PC su cui userai l'app.
+> ### Per acquistare la licenza
+> Entra nel server Discord **[L.Z.R](https://discord.gg/MU5GcJzhda)** e scrivimi in privato:
+> ti mando la chiave e ti do una mano se qualcosa non va.
 
 ## Manuale
 
@@ -53,8 +51,8 @@ offline o stamparlo. Lo stesso PDF viene **installato insieme all'app**: il puls
 
 ## Note
 
-- L'installer pesa 1,2 GB perché contiene le mappe già pronte di tutte le vetture: dopo
+- L'installer pesa 2 GB perché contiene le mappe già pronte di tutte le vetture: dopo
   l'installazione l'app lavora senza scaricare altro.
 - L'installer non è firmato con un certificato commerciale, quindi Windows mostra *«Windows ha
   protetto il PC»*. Clicca **Ulteriori informazioni** → **Esegui comunque**.
-- Serve internet una volta sola, al momento di attivare la chiave.
+- Internet serve per attivare la chiave e per la Livrea con AI.

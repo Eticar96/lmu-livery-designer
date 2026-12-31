@@ -28,6 +28,7 @@ nella [guida all'installazione](INSTALLAZIONE.md).
 16. [Se stai usando la prova gratuita](#16-se-stai-usando-la-prova-gratuita)
 17. [Scorciatoie da tastiera](#17-scorciatoie-da-tastiera)
 18. [Problemi frequenti](#18-problemi-frequenti)
+19. [Novità della 1.4.31 3D](#19-novità-della-1431-3d)
 
 ---
 
@@ -323,6 +324,8 @@ rilegge le livree già presenti.
 
 ## 16. Se stai usando la prova gratuita
 
+> La prova gratuita **non viene più rilasciata**. Questa parte serve solo a chi ha già una chiave di prova.
+
 La prova dura **7 giorni** e ti lascia usare tutto l'editor: vetture, varianti, preset,
 disegno a mano, salvataggio e riapertura dei progetti.
 
@@ -380,6 +383,33 @@ Nello showroom del gioco va **ricaricata** dopo ogni Build.
 **Ho esaurito i 3 caricamenti della prova.**
 Puoi continuare a disegnare e salvare per tutti i 7 giorni. Per caricarne altre serve la
 licenza completa.
+
+---
+
+## 19. Novità della 1.4.31 3D
+
+Le immagini di questo manuale sono della versione precedente: alcuni pulsanti hanno cambiato posto. Se non
+trovi una funzione, scrivila nella casella **Dove trovo…** in alto.
+
+### La vettura in 3D
+
+Sopra il disegno, alla voce **Vista**, scegli **Vettura**. Trascini per girare l'auto, la rotella fa lo zoom, un
+clic su un adesivo lo seleziona. È disponibile su 17 vetture PRO; sulle altre si lavora sulla mappa piatta.
+
+### Un adesivo sui due lati
+
+Con **Anche sull'altro lato** l'adesivo compare su tutti e due i fianchi e i due si muovono insieme.
+**Separa i due lati** li rende due adesivi indipendenti; **Togli dall'altro lato** ne lascia uno solo.
+Con la rotazione a 0 l'adesivo è dritto.
+
+### Livrea con AI
+
+1. Apri **Livrea con AI** e scegli da dove partire: un marchio, un render o una foto, da zero, un'opera d'arte.
+2. Aggiungi il tuo logo e, se vuoi, una nota (per esempio «disegni in oro cromato»).
+3. In **Varianti da proporre** scegli quante livree diverse vuoi.
+4. Premi **Genera la livrea**. Alla fine riapri dalle miniature quella che preferisci.
+
+Serve una tua chiave Google Gemini, con i suoi limiti d'uso. Dall'opera d'arte funziona senza AI.
 
 ---
 

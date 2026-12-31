@@ -10,11 +10,11 @@ l'installazione sembra andare storta — e non va storta.
 | | |
 |---|---|
 | Sistema | Windows 10 o Windows 11, a 64 bit |
-| Spazio su disco | circa **3 GB** durante l'installazione, **1,4 GB** dopo |
-| Internet | serve **una volta sola**, per attivare la chiave |
+| Spazio su disco | circa **5 GB** durante l'installazione, **2,1 GB** dopo |
+| Internet | serve per attivare la chiave e per la Livrea con AI |
 | Le Mans Ultimate | installato, se vuoi caricare le livree direttamente in gioco |
 
-Il download pesa 1,2 GB. Non è un errore: dentro ci sono le mappe già pronte di tutte le
+Il download pesa 2 GB. Non è un errore: dentro ci sono le mappe già pronte di tutte le
 vetture, ed è il motivo per cui l'app lavora veloce e **senza scaricare altro** dopo.
 
 ---
@@ -71,19 +71,19 @@ questo file altrove, non è stato messo lì da me.
 byte, il codice cambia. Apri PowerShell nella cartella dei download e scrivi:
 
 ```powershell
-Get-FileHash .\LiveryDesigner_Setup_1.4.31.exe -Algorithm SHA256
+Get-FileHash .\LiveryDesigner_Setup_1.4.31_3D.exe -Algorithm SHA256
 ```
 
 Deve uscire esattamente:
 
 ```
-AAD7397684986A062B5B766DE671541E4C74CF7C8A127B6E4821639555F8D0DC
+AD185A2849B9FCD3DE811E7850C657FAC4B34449AC47862D11156888B9C53E5A
 ```
 
 Se non combacia, **non installarlo** e avvisami.
 
 **3. Guarda chi dichiara di averlo fatto.** Tasto destro sul file → *Proprietà* → *Dettagli*:
-alla voce *Società* leggerai `LiveryDesigner`, alla voce *Versione file* `1.4.31`.
+alla voce *Società* leggerai `Leonardo Zampori`, alla voce *Versione file* `1.4.31`.
 
 ---
 
@@ -101,23 +101,26 @@ alla voce *Società* leggerai `LiveryDesigner`, alla voce *Versione file* `1.4.3
 
 ### E la rete?
 
-L'app contatta un solo indirizzo, e solo per la licenza:
+Per la **licenza**:
 
 - **all'attivazione**, una volta: invia la chiave e un'impronta del computer — un codice
   calcolato, non il tuo nome, non la tua email, non i tuoi file;
 - **mentre l'app è aperta**, un controllo periodico che la licenza sia ancora valida.
 
-Nessun dato sulle tue livree esce dal tuo PC. I progetti restano sul tuo disco.
+Per la **Livrea con AI**, solo se la usi: le immagini che carichi (render, foto, loghi), le tue note e
+l'anteprima della livrea vengono inviate a Google Gemini con la tua chiave. Se non la usi, non parte nulla.
+
+I progetti salvati restano sul tuo disco.
 
 ---
 
 ## Installazione, passo per passo
 
-1. **Scarica** `LiveryDesigner_Setup_1.4.31.exe` dalla
+1. **Scarica** `LiveryDesigner_Setup_1.4.31_3D.exe` dalla
    [pagina delle release](https://github.com/Eticar96/lmu-livery-designer/releases/latest).
 2. **Aprilo**. Compare l'avviso blu: *Ulteriori informazioni* → *Esegui comunque*.
 3. **Conferma** la richiesta di permessi di Windows (è l'installazione in Program Files).
-4. Segui l'installazione. Dura qualche minuto: sta scompattando 1,4 GB.
+4. Segui l'installazione. Dura qualche minuto: sta scompattando 2,1 GB.
 5. **Apri Livery Designer** dal menu Start.
 6. L'app chiede una **chiave**. Incolla quella che ti ho mandato e premi Attiva. Serve internet
    solo in questo momento.
