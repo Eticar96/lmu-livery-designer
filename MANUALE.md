@@ -1,347 +1,340 @@
 # Manuale di Livery Designer
 
-Guida completa, pensata per chi **non ha mai usato un programma di grafica**. Non serve
-conoscere Photoshop o GIMP: qui si lavora a click, e ogni cosa che fai la vedi subito.
+Versione 1.4.31 3D. È pensato per chi **non ha mai usato un programma di grafica**: qui si lavora a clic, e ogni cosa che fai la vedi subito sulla vettura.
 
-Se ti sei appena fermato davanti all'avviso di Windows durante l'installazione, la risposta è
-nella [guida all'installazione](INSTALLAZIONE.md).
+Se ti sei fermato davanti all'avviso di Windows durante l'installazione, la risposta è nella [guida all'installazione](INSTALLAZIONE.md).
 
 ---
 
 ## Indice
 
-1. [Come ragiona l'app (leggi questo per primo)](#1-come-ragiona-lapp)
-2. [Primo avvio e chiave](#2-primo-avvio-e-chiave)
-3. [La schermata, in sei zone](#3-la-schermata-in-sei-zone)
-4. [Scegliere la vettura](#4-scegliere-la-vettura)
-5. [Passo 0 — Partire da una livrea pronta](#5-passo-0--partire-da-una-livrea-pronta)
-6. [Passo 1 — Il colore di fondo](#6-passo-1--il-colore-di-fondo)
-7. [Colorare: i sei strumenti](#7-colorare-i-sei-strumenti)
-8. [Sfumature, trame e cromature](#8-sfumature-trame-e-cromature)
-9. [Passo 2 — Loghi e adesivi](#9-passo-2--loghi-e-adesivi)
-10. [Passo 3 — Testi e numeri](#10-passo-3--testi-e-numeri)
-11. [Passo 4 — Disegni geometrici](#11-passo-4--disegni-geometrici)
-12. [I materiali: carbonio, cromo, vinile](#12-i-materiali-carbonio-cromo-vinile)
-13. [Zone protette e controllo FIA](#13-zone-protette-e-controllo-fia)
-14. [Annullare, salvare, riaprire](#14-annullare-salvare-riaprire)
-15. [Portarla in gioco](#15-portarla-in-gioco)
-16. [Se stai usando la prova gratuita](#16-se-stai-usando-la-prova-gratuita)
-17. [Scorciatoie da tastiera](#17-scorciatoie-da-tastiera)
-18. [Problemi frequenti](#18-problemi-frequenti)
-19. [Novità della 1.4.31 3D](#19-novità-della-1431-3d)
+1. [La tua prima livrea in cinque minuti](#1-la-tua-prima-livrea-in-cinque-minuti)
+2. [Primo avvio e licenza](#2-primo-avvio-e-licenza)
+3. [Com'è fatta la schermata](#3-comè-fatta-la-schermata)
+4. [Mappa e vettura in 3D](#4-mappa-e-vettura-in-3d)
+5. [Scegliere la vettura](#5-scegliere-la-vettura)
+6. [Carrozzeria: livree pronte e colori](#6-carrozzeria-livree-pronte-e-colori)
+7. [Gli strumenti per colorare](#7-gli-strumenti-per-colorare)
+8. [Grafiche: forme, decalcomanie, pattern, scritte](#8-grafiche-forme-decalcomanie-pattern-scritte)
+9. [Sponsor: loghi e adesivi tuoi](#9-sponsor-loghi-e-adesivi-tuoi)
+10. [Modificare un adesivo e usarlo sui due lati](#10-modificare-un-adesivo-e-usarlo-sui-due-lati)
+11. [Livrea con AI](#11-livrea-con-ai)
+12. [La chiave Gemini gratuita](#12-la-chiave-gemini-gratuita)
+13. [Livrea illustrativa](#13-livrea-illustrativa)
+14. [Effetti e livelli](#14-effetti-e-livelli)
+15. [Materiali e cromo](#15-materiali-e-cromo)
+16. [Zone protette e cartelli](#16-zone-protette-e-cartelli)
+17. [Salvare e riaprire](#17-salvare-e-riaprire)
+18. [Portarla in gioco](#18-portarla-in-gioco)
+19. [Scorciatoie da tastiera](#19-scorciatoie-da-tastiera)
+20. [Problemi frequenti](#20-problemi-frequenti)
 
 ---
 
-## 1. Come ragiona l'app
+## 1. La tua prima livrea in cinque minuti
 
-Questa è l'unica cosa che conviene capire prima di toccare qualcosa. Dopo, tutto il resto
-diventa ovvio.
-
-La vettura che vedi nell'app **non è un modello 3D girevole**: è la sua carrozzeria *aperta e
-stesa in piano*, come la pelle di un pallone da calcio srotolata sul tavolo. I tecnici la
-chiamano mappa UV; a te basta sapere che è la **superficie dell'auto distesa**.
-
-![L'area di disegno con la vettura stesa in piano](manuale/img/05-area-disegno.png)
-
-Quando dipingi su quella mappa, il gioco la riavvolge sulla macchina. Un pezzo colorato sulla
-mappa diventa un pezzo colorato sull'auto, nella stessa posizione.
-
-Due parole che userò spesso:
-
-- **Pezzo**: la più piccola area che l'app riconosce da sola — un cofano, una fiancata, un
-  cerchio del parafango. Ci clicchi sopra e si colora tutto, già ritagliato.
-- **Pannello**: un gruppo di pezzi che nella realtà sono una lamiera sola.
-
-Non devi ritagliare niente a mano: le forme l'app le conosce già, vettura per vettura.
-
----
-
-## 2. Primo avvio e chiave
-
-Alla prima apertura l'app chiede la **chiave di licenza**. Incollala e premi Attiva: serve
-internet solo in quel momento, poi puoi lavorare anche offline.
-
-Subito dopo si apre la finestra di benvenuto, che riassume i passi principali. La puoi
-richiamare quando vuoi dal pulsante **Guida**, in alto.
+1. In alto clicca il nome della vettura e scegli la tua.
+2. In **Carrozzeria** fai doppio clic su una livrea pronta.
+3. Nella scheda **Colori** cambia le tinte.
+4. In **Sponsor** trascina i tuoi loghi sulla vettura.
+5. Premi **Installa nel gioco**.
 
 ![La finestra di benvenuto](manuale/img/01-benvenuto.png)
 
-> La chiave è legata al **tuo computer**. Se cambi PC, scrivimi su
-> [Discord](https://discord.gg/emM5QUXczS) e la sposto.
+---
+
+## 2. Primo avvio e licenza
+
+Alla prima apertura l'app chiede la **chiave di licenza**. Incollala e premi Attiva: in quel momento serve internet.
+
+> La licenza è legata al **tuo computer**. Se cambi PC, scrivimi su [Discord](https://discord.gg/MU5GcJzhda).
+
+Per inserire una chiave nuova o rinnovare vai in **Aiuto**, poi **Licenza**. La licenza dell'app e la chiave Gemini del capitolo 12 sono due cose diverse.
 
 ---
 
-## 3. La schermata, in sei zone
+## 3. Com'è fatta la schermata
 
-![Le sei zone dell'interfaccia](manuale/img/02-editor-intero-numerato.png)
+![Le sei zone dell'interfaccia](manuale/img/02-interfaccia.png)
 
 | | zona | a cosa serve |
 |---|---|---|
-| **1** | Barra in alto | nuovo progetto, salva, apri, **Build & Install LMU**, cartella del gioco, Guida |
-| **2** | Colonna sinistra | i cinque passi numerati: livrea pronta, colore di fondo, loghi, testi, disegni |
-| **3** | Strumenti | pennelli e riempimenti, annulla/ripeti, simmetria, zoom, vista Design/Region |
-| **4** | Area di disegno | la vettura distesa: è qui che si lavora |
-| **5** | Colonna destra | colore dei pannelli, sfumature, trame, proprietà dell'oggetto selezionato, materiali |
-| **6** | Barra in basso | strumento attivo, colore corrente, zoom, scorciatoie e stato di salvataggio |
+| **1** | Barra in alto | le sei aree di lavoro, la ricerca, la vettura, i menu Progetto e Aiuto, **Installa nel gioco** |
+| **2** | Colonna sinistra | i comandi dell'area che hai scelto |
+| **3** | Strumenti | riempimenti, pennello, lazo, gomma, annulla, cromo, simmetria, zoom, vista |
+| **4** | Area di lavoro | la vettura, stesa in piano o in 3D |
+| **5** | Colonna destra | le schede Effetti, Selezione e Livelli |
+| **6** | Barra in basso | strumento attivo, colore, zoom e stato del salvataggio |
 
-La **colonna sinistra è numerata da 0 a 4 apposta**: seguendo quei numeri dall'alto in basso
-ottieni una livrea completa senza sapere nient'altro.
+Le sei aree sono **Carrozzeria, Grafiche, Sponsor, Livrea con AI, Materiali** e **In pista**.
 
----
+### Non trovi una funzione?
 
-## 4. Scegliere la vettura
+Scrivila nella casella **Dove trovo…** in alto, per esempio «logo» o «cromo»: un clic sul risultato ti porta al comando giusto.
 
-Clicca il nome della vettura, in alto al centro. Si apre l'elenco diviso per classe —
-Hypercar, LMGT3, LMP2 e le altre.
-
-![Il selettore della vettura](manuale/img/07-scelta-vettura.png)
-
-Due dettagli utili:
-
-- L'etichetta verde **PANEL GRID** indica le vetture su cui l'app riconosce ogni singolo
-  pannello: lì il riempimento a click è chirurgico. Sulle altre si lavora a pennello e lazo.
-- Dove esiste più di un'**annata o campionato** (per esempio *2025 WEC* e *2026 ELMS*) la
-  scegli dalle etichette accanto al nome: cambiano i cartelli del numero gara e, su alcune
-  auto, la carrozzeria stessa.
-
-Cambiare vettura azzera il lavoro in corso: scegli prima, dipingi dopo.
+![La ricerca delle funzioni](manuale/img/23-dove-trovo.png)
 
 ---
 
-## 5. Passo 0 — Partire da una livrea pronta
+## 4. Mappa e vettura in 3D
 
-È il modo più rapido per avere qualcosa di bello in trenta secondi: scegli una livrea già
-fatta e poi la modifichi.
+Alla voce **Vista**, sopra l'area di lavoro, scegli come vedere la livrea.
 
-![La colonna dei passi, con le livree pronte](manuale/img/03-colonna-sinistra.png)
+**Grafica** mostra la carrozzeria aperta e stesa in piano, come la pelle di un pallone srotolata sul tavolo. È lo stesso foglio che legge il gioco.
 
-1. Usa i filtri in alto — **Tutti**, *Tinta unita*, *Sfumati*, *Trame*, **★ Livree PRO** — per
-   restringere la scelta.
-2. Clicca una miniatura. I pallini colorati sotto il nome sono le **varianti di colore** della
-   stessa livrea: cliccane uno per cambiarle palette, o il **+** per un colore tuo.
-3. Premi **Carica base selezionata sul canvas**.
+![La vettura stesa in piano](manuale/img/03-mappa.png)
 
-![La vettura con la livrea base caricata](manuale/img/10-livrea-base-caricata.png)
+**Vettura** la mostra in 3D. Trascini per girarla, la rotella fa lo zoom, e in basso trovi le viste pronte: Tre quarti, Alto, Sinistra, Destra, Davanti, Dietro. **Gira da sola** la fa ruotare.
 
-Sotto al pulsante trovi i comandi per lavorarci sopra:
+![La vettura in 3D](manuale/img/04-vettura-3d.png)
 
-- **+ Aggiungi una trama** / **+ Aggiungi un disegno**: applicano carbonio, fibra, righe o altri
-  motivi *sopra* la base.
-- **Riapplica**: ridipinge la base da zero. ⚠️ Le modifiche fatte a mano dopo il caricamento
-  **vanno perse** — è scritto anche nell'app.
-- **Ripristina**: riporta la base com'era appena caricata.
-- **Opacità base**: la rende semitrasparente, comodo per ricalcarci sopra.
-- **Rimuovi base livrea**: la toglie e resti con la tela pulita.
+Anche in 3D puoi cliccare un pezzo per modificarlo e trascinare gli adesivi. Il 3D c'è su **17 vetture PRO**; sulle altre lavori sulla mappa. Da molto vicino qualche dettaglio può differire: il riferimento finale resta l'auto nel gioco.
+
+**Materiali**, la terza vista, è spiegata nel [capitolo 15](#15-materiali-e-cromo).
 
 ---
 
-## 6. Passo 1 — Il colore di fondo
+## 5. Scegliere la vettura
 
-![Il riquadro del colore di fondo](manuale/img/19-colore-di-fondo.png)
+Clicca il nome della vettura in alto. L'elenco è diviso per classe: Hypercar, LMGT3, GTE, LMP2, LMP3 e Innovative Car.
 
-Qui scegli la tinta della carrozzeria e la applichi a tutta l'auto in un colpo. È il punto di
-partenza quando **non** usi una livrea pronta: prima il fondo, poi i dettagli.
+![Il selettore della vettura](manuale/img/05-scelta-vettura.png)
 
-C'è anche **Estrai palette da foto** (colonna destra): trascini la foto di un'auto o di
-un'immagine che ti piace e l'app ne ricava i colori, pronti da usare. Utile per riprodurre una
-livrea reale senza indovinare le tinte a occhio.
+Sotto ogni vettura trovi le **annate** e i campionati disponibili. Sceglila con cura: cambiano i cartelli del numero gara e, su alcune auto, anche la carrozzeria.
+
+Salva il progetto prima di cambiare vettura.
 
 ---
 
-## 7. Colorare: i sei strumenti
+## 6. Carrozzeria: livree pronte e colori
 
-![La barra degli strumenti](manuale/img/06-strumenti.png)
+![L'area Carrozzeria](manuale/img/06-carrozzeria.png)
+
+- **Livree PRO**: un clic la sceglie, un doppio clic la carica. I pallini sotto la miniatura sono le varianti di colore.
+- **Foglio bianco: modifica la vettura**: parti da una carrozzeria bianca e aggiungi tu disegni e trame.
+- **Colore di fondo**: una tinta su tutta la carrozzeria, con **Riempi tutto il corpo**.
+
+### Modificare la livrea caricata
+
+![Le schede Disegni e Colori](manuale/img/07-modifica-livrea.png)
+
+- **Disegni**: una riga per ogni forma. Aprila per cambiare colore, misura e posizione, oppure per toglierla. Con **Aggiungi** metti un disegno, una trama o un adesivo.
+- **Colori**: un colore per ogni zona della vettura, dal muso alla coda.
+- **Adesivi**: l'elenco di quelli già posati.
+
+**Riapplica** ridipinge la livrea e conserva adesivi e pennellate a mano. **Ripristina** la rimette com'era quando l'hai scelta. **Cambia livrea** torna all'elenco.
+
+---
+
+## 7. Gli strumenti per colorare
+
+![La barra degli strumenti](manuale/img/08-strumenti.png)
 
 | strumento | tasto | cosa fa |
 |---|---|---|
-| **Riempi pezzo** | `F` | un click colora **un pezzo**, seguendone la forma reale. Si ferma da solo su vetri, prese d'aria e carbonio |
-| **Riempi pannello** | `M` | colora l'**intero pannello logico**: più pezzi insieme, quelli che nella realtà sono una lamiera sola |
-| **Pennello** | `B` | dipingi a mano libera. La dimensione si regola accanto allo strumento |
-| **Lazo** | `Q` | disegni un contorno libero e ciò che resta dentro si colora |
-| **Lazo mesh** | — | come il lazo, ma si aggancia alle celle della griglia: bordi netti senza mano ferma |
-| **Gomma** | `E` | cancella. Funziona a click singolo, trascinando o a lazo |
-| **Preleva** | `I` | prende un colore già presente sul disegno e lo rende attivo |
+| **Riempi pezzo** | `F` | un clic colora il pezzo, seguendone la forma reale |
+| **Riempi pannello** | `M` | colora tutto il pannello: cofano, porta, parafango |
+| **Pennello** | `B` | dipinge a mano. Con **Resta nel pezzo** non esce sui pannelli vicini |
+| **Lazo** | `Q` | disegni un contorno e l'interno si colora |
+| **Lazo a cuciture** | | come il lazo, ma il bordo segue da solo le cuciture della vettura |
+| **Gomma** | `E` | cancella a punto, con la lente, un pannello intero o a lazo |
+| **Preleva** | `I` | prende un colore già presente sulla vettura |
 
-Nella colonna destra, in alto, l'app ti ricorda sempre quale strumento fa cosa:
-
-![Il promemoria degli strumenti](manuale/img/16-colora-pannelli.png)
-
-### Le tre opzioni che cambiano tutto
-
-- **Simmetria** — con la spunta attiva, quello che dipingi a sinistra compare identico a
-  destra. L'app sa quali pezzi sono gemelli (nell'esempio, *14 coppie*). Per una livrea da
-  gara la vuoi quasi sempre accesa.
-- **UVW** — mostra la trama a griglia che vedi sopra la vettura: è il reticolo della
-  carrozzeria, aiuta a capire dove finisce un pezzo. Non viene stampato sulla livrea.
-- **Safe-mask** — evidenzia le **zone protette**, quelle che non si possono dipingere
-  (vedi il [punto 13](#13-zone-protette-e-controllo-fia)).
-
-### Muoversi nel disegno
-
-Zoom con la **rotella** del mouse, oppure con i pulsanti `−` `+`; **Fit** rimette tutta la
-vettura dentro lo schermo. Si sposta la vista **trascinando** col mouse. `R` ricentra.
+- **Simmetria**: quello che dipingi su un lato arriva specchiato sull'altro. Spegnila se vuoi due fianchi diversi.
+- **Cromo**: quello che dipingi diventa cromato in gioco. Le pastiglie oro e argento accanto lo accendono da sole.
+- **Griglia dei pezzi**: mostra le linee che dividono la carrozzeria. Non finisce nella livrea.
+- **Zone non dipingibili**: evidenzia in rosso vetri, prese d'aria e cartelli.
 
 ---
 
-## 8. Sfumature, trame e cromature
+## 8. Grafiche: forme, decalcomanie, pattern, scritte
 
-Stanno nella colonna di destra, e sono il modo più veloce per far sembrare "professionale" una
-livrea semplice.
+Ogni elemento resta un oggetto: lo sposti, lo ingrandisci, lo ruoti e lo ricolori quando vuoi. Prima scegli il colore, poi **trascina** l'elemento sulla vettura, oppure cliccalo per metterlo al centro.
 
-![La colonna destra](manuale/img/04-colonna-destra.png)
+![Forme e decalcomanie](manuale/img/09-grafiche.png)
 
-- **Sfumatura** — un colore che sfuma in un altro. Scegli i due (o più) colori, il verso e
-  l'angolo. Puoi applicarla a tutta l'auto o a un pezzo solo.
-- **Trama** — riempie con un motivo: carbonio, fibra, righe, esagoni, squame e decine di altri.
-  Hai anche dei **preset** pronti, che sono ricetta completa (motivo + colori + scala).
-- **Cromo sulla sfumatura / Cromo sulla trama** — le spunte che aggiungono l'effetto metallico.
-- **Sfuma livrea base** — dà profondità a ciò che hai già dipinto: ogni colore presente diventa
-  una sfumatura verso una propria tonalità, **senza cambiare il disegno**. Scegli *Più scuro* o
-  *Più chiaro* e l'intensità. Si usa alla fine, quando la livrea ti piace già.
+- **Forme**: fasce, frecce, cunei, fulmini, galloni.
+- **Decalcomanie**: oltre 500 elementi divisi per famiglia, fra cui pennellate, fiamme, scie, retini, bandiere e illustrazioni d'arte.
+- **Pattern**: scegli motivo e colori, regola angolo e ripetizioni, poi premi **Metti il pattern sulla vettura**.
+- **Scritte**: testo, font, grandezza, colore e bordo, poi **Metti la scritta sulla vettura**.
 
----
+![Il generatore di pattern](manuale/img/10-pattern.png)
 
-## 9. Passo 2 — Loghi e adesivi
-
-![Il riquadro dei loghi](manuale/img/11-loghi.png)
-
-Due schede: **Loghi** (la libreria inclusa) e **Personalizzato** (i tuoi file). Cerchi col
-campo di ricerca, poi:
-
-- **trascini** il logo sulla vettura, oppure **doppio click** per piazzarlo al centro;
-- puoi caricare i tuoi file **PNG, JPEG o SVG** trascinandoli direttamente nella finestra.
-
-Una volta piazzato, l'adesivo si seleziona con un click e si modifica nel riquadro
-**Proprietà selezione**:
-
-![Le proprietà dell'adesivo selezionato](manuale/img/17-proprieta-selezione.png)
-
-Posizione, dimensione, rotazione, opacità, specchiatura orizzontale o verticale, **tinta** (per
-ricolorare un logo bianco), fusione col fondo, duplica, porta avanti o indietro, elimina.
-
-L'ordine degli adesivi si vede e si cambia nell'elenco **Layer ordinati**: chi sta in alto nella
-lista sta sopra agli altri sulla vettura.
+![Le scritte](manuale/img/11-scritte.png)
 
 ---
 
-## 10. Passo 3 — Testi e numeri
+## 9. Sponsor: loghi e adesivi tuoi
 
-![Il riquadro del testo](manuale/img/12-testo.png)
+![L'area Sponsor](manuale/img/12-sponsor.png)
 
-Scrivi il testo, scegli carattere, dimensione e colore, grassetto o corsivo, e il contorno con
-il suo spessore. Premi genera: diventa un adesivo come gli altri, che puoi spostare, ruotare e
-ridimensionare.
-
-> Il **numero di gara** sulle targhe regolamentari lo mette il gioco: quelle aree sono protette
-> e non vanno coperte (vedi il punto 13).
+- **Loghi**: 553 marchi divisi in categorie, con la ricerca. Trascinali sulla vettura o fai doppio clic.
+- **I tuoi loghi**: trascina il file nel riquadro o premi **Sfoglia**. Il formato migliore è un PNG con sfondo trasparente. Li ritrovi nella scheda **Personalizzato**.
 
 ---
 
-## 11. Passo 4 — Disegni geometrici
+## 10. Modificare un adesivo e usarlo sui due lati
 
-![Il generatore di disegni](manuale/img/13-pattern.png)
+Clicca un adesivo, sulla mappa o in 3D. A sinistra compare la sua scheda: colore, grandezza, rotazione, opacità, porta sopra o sotto, duplica, togli. La colonna destra, scheda **Selezione**, ha i valori precisi.
 
-Un generatore per creare al volo motivi a due colori — righe, frecce, chevron, scacchi, sweep —
-scegliendo numero, angolo e colori. Il risultato finisce fra i tuoi adesivi personalizzati,
-pronto da piazzare.
+![Una scritta su tutti e due i lati](manuale/img/13-due-lati.png)
 
-È il modo semplice per fare fasce e bandiere senza disegnarle a mano.
+- **Anche sull'altro lato**: l'adesivo compare sui due fianchi e i due si muovono insieme, da qualunque lato li trascini.
+- **Separa i due lati**: diventano due adesivi indipendenti, ognuno con la sua posizione, misura e rotazione.
+- **Togli dall'altro lato**: ne resta uno solo.
+- **Continua sui pezzi vicini**: l'adesivo prosegue da un pannello all'altro, come un vinile vero.
+- **Resta nel pezzo**: l'adesivo si ferma al bordo del pannello.
 
 ---
 
-## 12. I materiali: carbonio, cromo, vinile
+## 11. Livrea con AI
 
-Una livrea non è solo colore: il gioco vuole sapere anche **di che materiale** è ogni zona. Ci
-pensa la seconda mappa che l'app genera da sola, e che puoi regolare qui:
+Scegli da dove partire e l'app costruisce la livrea sui pezzi della tua vettura, con i cartelli liberi e i loghi su tutti e due i lati.
 
-![Il riquadro dei materiali](manuale/img/18-materiali.png)
+![L'area Livrea con AI](manuale/img/14-livrea-ai.png)
 
-| materiale | effetto in gioco |
+### Con o senza chiave
+
+**L'app funziona anche senza chiave AI.** Tutto l'editor è disponibile, e anche **Genera la livrea** funziona: la livrea la compone l'app. Con una chiave Gemini, che puoi creare gratis, il risultato è più ricco.
+
+| | senza chiave | con la tua chiave Gemini |
+|---|---|---|
+| Editor, livree PRO, loghi, 3D, installazione | sì | sì |
+| Livrea da zero o dai colori di un logo | sì, composta dall'app | sì, progettata con l'AI |
+| Livrea da un render o da una foto | semplice: l'app legge colori e linee principali | l'AI legge anche zone, trame e dettagli |
+| L'AI confronta il risultato con l'esempio e lo corregge | no | sì |
+| **Chiedi una modifica** a parole | no | sì |
+| Livrea illustrativa | sì | sì, non usa l'AI |
+
+Senza chiave l'app mostra «Nessuna chiave: configurala per usare l'AI»: puoi ignorarlo e generare lo stesso.
+
+### I cinque passi
+
+![I passi della Livrea con AI](manuale/img/16-ai-passi.png)
+
+1. **L'esempio** (facoltativo): fino a 4 viste della stessa livrea.
+2. **Loghi e marchi**: il logo **Principale** dà colori e stile, gli **Sponsor** li posa l'app.
+3. **Colori**: li decide l'AI o li scegli tu.
+4. **Stile** (facoltativo): geometrie o decalcomanie, sfumature, trame, cromo, sobria o ricca.
+5. **Rifinitura**: le tue note, le revisioni e quante **varianti** vuoi. Di base sono 2, fino a 6.
+
+Premi **Genera la livrea** e aspetta: compare quando è finita. Può volerci qualche minuto, di più se chiedi molte varianti.
+
+![Le varianti da riaprire](manuale/img/17-ai-varianti.png)
+
+Le **Varianti diverse** sono livree differenti: clicca la miniatura di quella che preferisci. Se invece leggi «Stessa livrea, prima e dopo la revisione», le miniature sono due versioni della stessa.
+
+Poi puoi scrivere cosa cambiare in **Chiedi una modifica** (con la chiave), oppure usare **Ritocca a mano disegni, trame e colori**.
+
+---
+
+## 12. La chiave Gemini gratuita
+
+È facoltativa. Si crea sul sito di Google in pochi clic: l'app ti dà il collegamento e controlla che la chiave funzioni.
+
+![La configurazione della chiave](manuale/img/15-chiave-gemini.png)
+
+1. In **Livrea con AI** premi **Configura chiave**.
+2. Clicca il collegamento **aistudio.google.com/apikey** ed entra con il tuo account Google.
+3. Accetta le condizioni di Google, se te lo chiede. Copia la chiave che trovi, o premi **Create API key** per crearne una.
+4. Torna nell'app, incolla la chiave e premi **Aggiungi e verifica**.
+
+Se la chiave è appena nata e l'app la rifiuta, aspetta un minuto e riprova.
+
+**Da sapere**
+
+- Google offre un piano gratuito con un limite di richieste. Finito il limite, l'app ti dice quando torna disponibile e intanto puoi continuare senza AI.
+- Google richiede di avere almeno 18 anni. Limiti e condizioni li decide Google e possono cambiare.
+- La chiave resta sul tuo PC, protetta da Windows. Non mandarla a nessuno.
+- Quando usi l'AI, le immagini, i loghi e le note vengono inviati a Google, che può usarli per migliorare i suoi servizi: non inviare foto private o materiale riservato.
+
+---
+
+## 13. Livrea illustrativa
+
+Un'opera d'arte che veste tutta la vettura. La compone l'app, **senza AI e senza chiave**.
+
+![La livrea illustrativa](manuale/img/18-illustrativa.png)
+
+1. In **Livrea con AI** scegli **Illustrativa**.
+2. Scegli l'opera: carpe, gru, onde, fiori, araldica e altre.
+3. Se vuoi, scegli sfondo, rifinitura e carbonio.
+4. Premi **Componi la livrea illustrativa**. Gli sponsor li aggiungi dopo.
+
+---
+
+## 14. Effetti e livelli
+
+Li trovi nella colonna destra, quando lavori sulla mappa.
+
+![Le schede Effetti e Livelli](manuale/img/19-effetti-livelli.png)
+
+- **Sfumatura**: un colore che sfuma in un altro, con molti preset pronti.
+- **Trama**: carbonio, righe, retini, esagoni.
+- **Sfuma la livrea**: dà profondità ai colori già presenti senza cambiare il disegno.
+- **Estrai palette da foto**: carichi una foto e ne ricavi i colori.
+- **Livelli**: l'ordine degli adesivi. Chi sta più in alto copre gli altri.
+
+---
+
+## 15. Materiali e cromo
+
+![La vista Materiali](manuale/img/20-materiali.png)
+
+Scegli un materiale a sinistra e clicca un pezzo della vettura.
+
+| materiale | in gioco |
 |---|---|
-| **PAINT** | vernice normale |
-| **CARBON** | fibra di carbonio a vista |
-| **CHROME** | cromato, riflettente |
-| **VINYL** | wrap, meno lucido della vernice |
-| **LOGO** | sticker bianco |
+| **Vernice** | il tuo colore, con la vernice normale |
+| **Carbonio** | fibra di carbonio a vista |
+| **Cromato** | la zona è pronta per la finitura cromata |
+| **Vinile** | la zona è pronta per la finitura vinile |
 
-La scheda **Region**, in alto accanto a *Design*, mostra questa seconda mappa:
+Se non tocchi niente va bene lo stesso: l'app assegna i materiali da sola.
 
-![La vista Region](manuale/img/14-region.png)
-
-Se non la tocchi, va benissimo lo stesso: l'app assegna i materiali corretti da sola.
+> **Il cromo ha un passaggio in gioco.** Dopo aver installato la livrea, nello showroom di Le Mans Ultimate apri le opzioni del materiale e assegna **Cromata**. Senza questo passaggio l'oro appare come un giallo normale.
 
 ---
 
-## 13. Zone protette e controllo FIA
+## 16. Zone protette e cartelli
 
-Alcune aree della vettura **non si possono dipingere**, e l'app te lo impedisce: le targhe del
-numero di gara, i loghi obbligatori del campionato, le parti in carbonio strutturale. Se provi
-a colorarle, compare un avviso e il colore non viene applicato. Non è un difetto: una livrea che
-le copre verrebbe rifiutata.
+Vetri, prese d'aria e cartelli del numero non si dipingono: se ci provi, l'app te lo dice.
 
-Quando premi **Build & Install**, prima di costruire parte un controllo:
+**Cartelli FIA sopra** tiene i cartelli obbligatori del gioco sopra la tua livrea. Un adesivo che ci passa sotto viene coperto solo lì. Se la spegni, la tua grafica copre anche quelle zone: nelle gare con regolamento lo fai a tuo rischio.
 
-![Il controllo pre-build](manuale/img/15-controllo-fia.png)
-
-- ✅ **number_plate_clear** — l'area del numero di gara è libera
-- ✅ **no_forbidden_logos** — nessun logo vietato fra quelli piazzati
-- ⚠️ **decal_count** — avvisi sul numero di adesivi
-- ⚠️ **body_color_custom** — ti ricorda che il colore di fondo è ancora quello predefinito
-
-I **✓ verdi** sono controlli passati, i **⚠ gialli** sono consigli (puoi proseguire lo stesso,
-con **Procedi al Build**), i **🛑 rossi** bloccano: vanno sistemati prima.
+Il numero di gara lo mette il gioco.
 
 ---
 
-## 14. Annullare, salvare, riaprire
+## 17. Salvare e riaprire
 
-- **Annulla** e **Ripeti** (nella barra degli strumenti) tornano indietro su tutto: colori,
-  adesivi, spostamenti, rotazioni.
-- **Salva progetto** mette da parte il lavoro completo, riapribile e modificabile.
-  **Apri progetto** lo recupera.
-- **Salva stato** / **Carica stato** servono per una fotografia rapida del lavoro in corso.
-- **Nuovo** riparte da zero.
+Dal menu **Progetto**:
 
-In basso a destra l'app mostra **Salvato** quando il lavoro è al sicuro.
+- **Salva progetto**: mette da parte tutto il lavoro, che resta modificabile. Se il progetto esiste già, scegli se sovrascriverlo o salvarne uno nuovo.
+- **Apri progetto**: l'elenco dei tuoi salvataggi. In fondo trovi anche i comandi per esportare e importare la livrea in un file, utile per un backup o per un altro PC.
+- **Nuova livrea**: riparte da zero, dopo averti chiesto conferma.
 
----
-
-## 15. Portarla in gioco
-
-1. Premi **Build & Install LMU**, in alto a destra.
-2. Passa il controllo descritto sopra e premi **Procedi al Build**.
-3. L'app genera i due file che il gioco vuole — `customskin.tga` e `customskin_region.tga`, in
-   TGA non compresso — e li **installa da sola** nella cartella delle livree di Le Mans
-   Ultimate. Non devi spostare niente a mano.
-4. Apri il gioco, vai nello showroom e **carica** la livrea.
-
-Se l'app non trova il gioco, indicale tu la cartella con **Cartella LMU**. **Refresh LMU**
-rilegge le livree già presenti.
-
-**Scarica ZIP** serve invece a portarti via i file, per condividerli o archiviarli.
+**Annulla** e **Ripeti** (`Ctrl+Z` e `Ctrl+Y`) valgono per colori, disegni e adesivi.
 
 ---
 
-## 16. Se stai usando la prova gratuita
+## 18. Portarla in gioco
 
-> La prova gratuita **non viene più rilasciata**. Questa parte serve solo a chi ha già una chiave di prova.
+![L'area In pista](manuale/img/21-in-pista.png)
 
-La prova dura **7 giorni** e ti lascia usare tutto l'editor: vetture, varianti, preset,
-disegno a mano, salvataggio e riapertura dei progetti.
+1. Premi **Installa nel gioco**.
+2. L'app controlla la livrea e ti mostra il risultato. Premi di nuovo **Installa nel gioco** per confermare.
+3. Apri Le Mans Ultimate, vai nello showroom e scegli la livrea.
 
-Due limiti, che riguardano solo l'uscita dei file:
+![Il controllo prima dell'installazione](manuale/img/22-controllo.png)
 
-- puoi **caricare 3 livree dentro il gioco** — il contatore lo vedi in alto;
-- **Scarica ZIP** e il salvataggio dei file sul disco sono riservati alla licenza completa.
-
-Alla scadenza **le tue livree restano salvate**: il giorno in cui attivi la licenza completa le
-riapri esattamente dove le avevi lasciate, senza rifare niente.
-
-La prova vale **una volta per computer**.
+- **Ricarica nel gioco**: aggiorna la livrea nello showroom, se il gioco è aperto.
+- **Scarica ZIP**: i due file della livrea, da condividere con gli amici. Si attiva dopo l'installazione nel gioco.
+- **Cartella LMU**: indica dove si trova Le Mans Ultimate, se l'app non lo trova da sola.
 
 ---
 
-## 17. Scorciatoie da tastiera
+## 19. Scorciatoie da tastiera
 
 | tasto | azione |
 |---|---|
@@ -352,65 +345,43 @@ La prova vale **una volta per computer**.
 | `E` | gomma |
 | `I` | preleva colore |
 | `L` | lente d'ingrandimento |
-| `R` | ricentra la vista al 100% |
-| trascina il mouse | sposta la vista |
+| `R` | centra la vista |
+| `Ctrl+Z` / `Ctrl+Y` | annulla / ripeti |
 | rotella | zoom |
 
+L'elenco completo è in **Aiuto**, poi **Scorciatoie**.
+
 ---
 
-## 18. Problemi frequenti
+## 20. Problemi frequenti
 
 **Clicco su una zona e non si colora.**
-È una zona protetta (targa del numero, logo obbligatorio, carbonio strutturale). Attiva
-*Safe-mask* per vederle tutte evidenziate.
+È una zona protetta. Accendi **Zone non dipingibili** per vederle.
 
-**Ho caricato una livrea pronta e poi ho premuto Riapplica: ho perso il lavoro.**
-*Riapplica* ridipinge la base da zero. Usa **Annulla** subito: torna indietro.
+**Ho dipinto da un lato e si è colorato anche l'altro.**
+È la **Simmetria**: spegnila per avere due fianchi diversi.
 
-**Il colore sborda dove non voglio.**
-Stai usando il pennello a mano libera: passa a **Riempi pezzo** (`F`), che segue da solo i
-contorni reali.
+**L'adesivo sull'altro lato si muove insieme al primo.**
+Cliccalo e premi **Separa i due lati**.
 
-**Ho dipinto solo da un lato e si è colorato anche l'altro.**
-È la **Simmetria**: toglie la spunta se vuoi un disegno asimmetrico.
+**Non vedo il pulsante Vettura.**
+Il 3D c'è su 17 vetture PRO. Sulle altre lavora sulla mappa.
+
+**La Livrea con AI dice «Nessuna chiave».**
+Puoi generare lo stesso. Per risultati più ricchi segui il [capitolo 12](#12-la-chiave-gemini-gratuita).
+
+**I crediti AI sono esauriti.**
+È il limite gratuito di Google. L'app indica quando torna disponibile.
+
+**L'oro cromato in gioco sembra giallo.**
+Assegna **Cromata** nello showroom: vedi il [capitolo 15](#15-materiali-e-cromo).
+
+**La livrea in gioco è quella vecchia.**
+Premi **Ricarica nel gioco**, oppure riavvia Le Mans Ultimate.
 
 **L'app non trova Le Mans Ultimate.**
-Indica la cartella a mano con **Cartella LMU**.
-
-**La livrea in gioco non si vede / è quella vecchia.**
-Nello showroom del gioco va **ricaricata** dopo ogni Build.
-
-**Ho esaurito i 3 caricamenti della prova.**
-Puoi continuare a disegnare e salvare per tutti i 7 giorni. Per caricarne altre serve la
-licenza completa.
+In **In pista** premi **Cartella LMU** e indica la cartella.
 
 ---
 
-## 19. Novità della 1.4.31 3D
-
-Le immagini di questo manuale sono della versione precedente: alcuni pulsanti hanno cambiato posto. Se non
-trovi una funzione, scrivila nella casella **Dove trovo…** in alto.
-
-### La vettura in 3D
-
-Sopra il disegno, alla voce **Vista**, scegli **Vettura**. Trascini per girare l'auto, la rotella fa lo zoom, un
-clic su un adesivo lo seleziona. È disponibile su 17 vetture PRO; sulle altre si lavora sulla mappa piatta.
-
-### Un adesivo sui due lati
-
-Con **Anche sull'altro lato** l'adesivo compare su tutti e due i fianchi e i due si muovono insieme.
-**Separa i due lati** li rende due adesivi indipendenti; **Togli dall'altro lato** ne lascia uno solo.
-Con la rotazione a 0 l'adesivo è dritto.
-
-### Livrea con AI
-
-1. Apri **Livrea con AI** e scegli da dove partire: un marchio, un render o una foto, da zero, un'opera d'arte.
-2. Aggiungi il tuo logo e, se vuoi, una nota (per esempio «disegni in oro cromato»).
-3. In **Varianti da proporre** scegli quante livree diverse vuoi.
-4. Premi **Genera la livrea**. Alla fine riapri dalle miniature quella che preferisci.
-
-Serve una tua chiave Google Gemini, con i suoi limiti d'uso. Dall'opera d'arte funziona senza AI.
-
----
-
-Qualunque cosa non torni, scrivimi su **[Discord](https://discord.gg/emM5QUXczS)**: rispondo io.
+Qualunque cosa non torni, scrivimi su **[Discord](https://discord.gg/MU5GcJzhda)**: rispondo io.

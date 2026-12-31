@@ -17,9 +17,9 @@ Windows 10 / 11 a 64 bit · 2 GB · internet per attivare la chiave e per la Liv
 ## Cosa fa
 
 - **Vettura in 3D** su 17 vetture PRO: giri l'auto e sposti gli adesivi direttamente sulla carrozzeria
-- **Livrea con AI** da un marchio, da un render, da zero o da un'opera d'arte (con la tua chiave Google Gemini;
-  dall'opera d'arte funziona senza AI)
-- **32 vetture, 124 varianti** — Hypercar, LMP2, LMGT3, con le annate dei campionati WEC,
+- **Livrea con AI** da un marchio, da un render, da zero o da un'opera d'arte. Funziona anche senza chiave AI;
+  con una tua chiave Gemini, che puoi creare gratis, le livree sono più ricche ([come si crea](MANUALE.md#12-la-chiave-gemini-gratuita))
+- **Oltre 30 vetture, oltre 120 varianti** — Hypercar, LMP2, LMP3, LMGT3, GTE, con le annate dei campionati WEC,
   Le Mans ed ELMS e i cartelli numero gara giusti per ognuno
 - **Preset professionali** per classe, costruiti sui ruoli dei pannelli di ogni vettura: il
   cofano sa di essere un cofano, la fiancata una fiancata
@@ -46,8 +46,8 @@ come ragiona l'app, si arriva alla livrea caricata in gioco.
 
 Lo trovi anche in **PDF**, allegato alla
 [release](https://github.com/Eticar96/lmu-livery-designer/releases/latest), se preferisci leggerlo
-offline o stamparlo. Lo stesso PDF viene **installato insieme all'app**: il pulsante
-**Manuale**, in alto nell'editor, lo apre anche senza internet.
+offline o stamparlo. Con l'app è installata un'edizione precedente
+del manuale: per le funzioni nuove usa questa.
 
 ## Note
 
@@ -55,4 +55,4 @@ offline o stamparlo. Lo stesso PDF viene **installato insieme all'app**: il puls
   l'installazione l'app lavora senza scaricare altro.
 - L'installer non è firmato con un certificato commerciale, quindi Windows mostra *«Windows ha
   protetto il PC»*. Clicca **Ulteriori informazioni** → **Esegui comunque**.
-- Internet serve per attivare la chiave e per la Livrea con AI.
+- Internet serve per attivare la licenza e per usare l'AI con la tua chiave Gemini.
