@@ -206,8 +206,6 @@ Scegli da dove partire e l'app costruisce la livrea sui pezzi della tua vettura,
 | **Chiedi una modifica** a parole | no | sì |
 | Livrea illustrativa | sì | sì, non usa l'AI |
 
-Senza chiave l'app mostra «Nessuna chiave: configurala per usare l'AI»: puoi ignorarlo e generare lo stesso.
-
 ### I cinque passi
 
 ![I passi della Livrea con AI](manuale/img/16-ai-passi.png)
@@ -243,7 +241,7 @@ Se la chiave è appena nata e l'app la rifiuta, aspetta un minuto e riprova.
 
 **Da sapere**
 
-- Google offre un piano gratuito con un limite di richieste. Finito il limite, l'app ti dice quando torna disponibile e intanto puoi continuare senza AI.
+- Google offre un piano gratuito con un limite di richieste. Finito il limite, l'app ti dice quando torna disponibile. Il resto dell'editor funziona come sempre.
 - Google richiede di avere almeno 18 anni. Limiti e condizioni li decide Google e possono cambiare.
 - La chiave resta sul tuo PC, protetta da Windows. Non mandarla a nessuno.
 - Quando usi l'AI, le immagini, i loghi e le note vengono inviati a Google, che può usarli per migliorare i suoi servizi: non inviare foto private o materiale riservato.
@@ -367,8 +365,8 @@ Cliccalo e premi **Separa i due lati**.
 **Non vedo il pulsante Vettura.**
 Il 3D c'è su 17 vetture PRO. Sulle altre lavora sulla mappa.
 
-**La Livrea con AI dice «Nessuna chiave».**
-Puoi generare lo stesso. Per risultati più ricchi segui il [capitolo 12](#12-la-chiave-gemini-gratuita).
+**Devo avere per forza una chiave AI?**
+No: senza chiave la livrea la compone l'app. Per risultati più ricchi segui il [capitolo 12](#12-la-chiave-gemini-gratuita).
 
 **I crediti AI sono esauriti.**
 È il limite gratuito di Google. L'app indica quando torna disponibile.

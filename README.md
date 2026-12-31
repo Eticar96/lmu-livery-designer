@@ -46,8 +46,8 @@ come ragiona l'app, si arriva alla livrea caricata in gioco.
 
 Lo trovi anche in **PDF**, allegato alla
 [release](https://github.com/Eticar96/lmu-livery-designer/releases/latest), se preferisci leggerlo
-offline o stamparlo. Con l'app è installata un'edizione precedente
-del manuale: per le funzioni nuove usa questa.
+offline o stamparlo. Lo stesso PDF viene installato insieme all'app: lo apri
+da **Aiuto**, poi **Manuale**, anche senza internet.
 
 ## Note
 

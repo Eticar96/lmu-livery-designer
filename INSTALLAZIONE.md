@@ -64,7 +64,7 @@ Get-FileHash .\LiveryDesigner_Setup_1.4.31_3D.exe -Algorithm SHA256
 Deve uscire esattamente:
 
 ```
-AD185A2849B9FCD3DE811E7850C657FAC4B34449AC47862D11156888B9C53E5A
+E31FBE49D280DB587CAAE241E035D99DB59350ACD9DB077ADAC7C24C826A922F
 ```
 
 Se non combacia, **non installarlo** e avvisami.
@@ -78,7 +78,7 @@ Se non combacia, **non installarlo** e avvisami.
 - Copia l'app in `C:\Program Files\Livery Designer` (chiede i permessi di amministratore, come ogni programma che scrive lì).
 - Crea i tuoi dati — livree salvate, cache, impostazioni — in `%LOCALAPPDATA%\LiveryDesigner`, cioè dentro il tuo profilo utente.
 - Aggiunge un collegamento nel menu Start.
-- Copia il **manuale in PDF** accanto all'app: dentro Livery Designer il pulsante **Manuale** lo apre, e funziona anche senza internet.
+- Copia il **manuale in PDF** accanto all'app: dentro Livery Designer lo apri da **Aiuto**, poi **Manuale**, anche senza internet.
 - **Non** installa servizi in background, **non** modifica il gioco, **non** tocca file di sistema. Quando l'app è chiusa, non gira nulla.
 
 ### E la rete?
